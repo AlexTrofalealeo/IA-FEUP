@@ -1,0 +1,6 @@
+[submodule "IA-Assignment1"]
+	path = IA-Assignment1
+	url = https://github.com/AlexTrofalealeo/IA_Proj.git
+[submodule "IA-Assignment2"]
+	path = IA-Assignment2
+	url = https://github.com/AlexTrofalealeo/IA_Proj2.git
