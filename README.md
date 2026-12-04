@@ -1,6 +1,6 @@
 # IA (Inteligência Artificial) 2023/2024
 
-> This repository contains the practical assignments for the **`Artificial Intelligence (IA)`** course in the **`Bachelor in Informatics and Computing Engineering (MEIC)`** at **`FEUP (Faculdade de Engenharia da Universidade do Porto)`**, academic year 2023/2024.
+> This repository contains the practical assignments for the **`Artificial Intelligence (IA)`** course in the **`Bachelor in Informatics and Computing Engineering (LEIC)`** at **`FEUP (Faculdade de Engenharia da Universidade do Porto)`**, academic year 2023/2024.
 
 ## Assignments
 
