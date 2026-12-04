@@ -4,7 +4,7 @@
 
 ## Assignments
 
-### [A1 - Sokobond AI Solver](./IA-Assignment1) _(Grade: 18/20)_
+### [A1 - Sokobond AI Solver](https://github.com/AlexTrofalealeo/IA_Proj) _(Grade: 18/20)_
 
 Implementation of the **Sokobond** puzzle game with an AI solver using various search algorithms. The project features a playable Pygame interface with 7 levels and supports both human and AI play modes.
 
@@ -16,7 +16,7 @@ Implementation of the **Sokobond** puzzle game with an AI solver using various s
 
 ---
 
-### [A2 - Spruce Tree Type Detection](./IA-Assignment2)
+### [A2 - Spruce Tree Type Detection](https://github.com/AlexTrofalealeo/IA_Proj2)
 
 Machine learning classification project to predict whether **Spruce** is the predominant tree type in forest land portions based on cartographic data (elevation, slope, distances to hydrology/roads/fire points, soil type).
 
